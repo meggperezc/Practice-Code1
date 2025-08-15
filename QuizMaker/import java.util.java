@@ -40,6 +40,8 @@ class QuizMaker{
 
      System.out.println("\nYou got " + score + " out of 2 correct!");
 
+     fetch.close();
+
      
 
 
@@ -89,6 +91,7 @@ class QuizMaker{
     
 
     
+
 
 
 
